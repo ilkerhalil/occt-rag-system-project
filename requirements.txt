@@ -1,0 +1,21 @@
+# Core RAG components
+sentence-transformers>=2.2.2
+chromadb>=0.4.0
+ollama>=0.1.0
+
+# Document processing
+gitpython>=3.1.0
+markdown>=3.4.0
+beautifulsoup4>=4.12.0
+pathlib2>=2.3.0
+chardet>=5.0.0
+
+# Configuration & data
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+toml>=0.10.0
+
+# CLI & UI
+click>=8.0.0
+rich>=13.0.0
+prompt-toolkit>=3.0.0
